@@ -16,7 +16,7 @@ I now work in mechanical R&D at FIH Mobile in New Taipei, Taiwan.
 | **SAAB 340B flight tests**<br>Group project | Did the lift and drag analysis. | MATLAB |
 | **Unmanned aircraft design and build**<br>Tamkang University UAV Laboratory | Designed two aircraft with teammates and contributed to five in total, including CAD, structural analysis and laser-cut parts. | MATLAB, Digital DATCOM, Ansys Fluent, CATIA |
 
-The [portfolio](https://debbiechang1128-netizen.github.io/) gives the results and limits of each project.
+The [portfolio](https://debbiechang1128-netizen.github.io/) explains my part in each project, with results and limits where I have them.
 
 ## Tools
 
