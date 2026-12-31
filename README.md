@@ -1,4 +1,4 @@
-![Te-Hsin (Debbie) Chang, aerospace engineer, aerodynamics](assets/banner.svg)
+![Te-Hsin (Debbie) Chang, aerospace engineer, aerodynamics. To-scale outline of the RAE 2822 supercritical aerofoil.](assets/banner.svg)
 
 I'm an aerospace engineer specialising in aerodynamics. For my MSc at Cranfield University, I tested shock-wave/boundary-layer interactions in a supersonic wind tunnel. I have also run RANS and DES simulations, worked on transonic aerofoils and built unmanned aircraft with teammates.
 
